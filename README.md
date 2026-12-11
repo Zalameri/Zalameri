@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -39,7 +39,7 @@
 
 | Project | What it does | Built with |
 |---|---|---|
-| 💧 [**AquaGent**](https://github.com/Zalameri/aquagent) · [case study](https://zalameri.github.io/project.html?p=aquagent) | Full-stack water-harvesting web app with five role-based workspaces; recommends safe plans using Bayesian inference and constraint satisfaction | Python, FastAPI, SQLite |
+| 💧 [**AquaGent**](https://github.com/Zalameri/aquagent) · [case study](https://zalameri.github.io/project.html?p=aquagent) | AI decision-support system for atmospheric water harvesting using Bayesian inference and constraint satisfaction | Python, Streamlit |
 | 📚 [**Smart Study**](https://github.com/Zalameri/smart-study) · [case study](https://zalameri.github.io/project.html?p=smart-study) | Full-stack study platform with bilingual quiz generation from students' notes | PHP, MySQL, JavaScript |
 | 🌱 [**PlantCare AI**](https://github.com/Zalameri/plantcare-ai) · [case study](https://zalameri.github.io/project.html?p=plantcare-ai) | Plant-disease diagnosis from a single leaf image with validated AI output | React, TypeScript |
 
